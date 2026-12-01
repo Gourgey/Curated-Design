@@ -601,8 +601,12 @@ const localFirstApps = [
   {
     name: "concinnity",
     slug: "concinnity",
-    // No App Store listing yet.
-    unsupportedClaims: [/apps\.apple\.com/i, /Download on the App Store/i],
+    // iCloud sync is on by default, and widgets are not on Mac.
+    unsupportedClaims: [
+      /optional iCloud sync|optionally synced|if you turn on|turn on iCloud sync/i,
+      /Mac widget|Edit Widgets on Mac|\bdesktop\b/i,
+      /four main places/i,
+    ],
   },
   {
     name: "CuratedLedger",

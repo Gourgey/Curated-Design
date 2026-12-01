@@ -1,21 +1,33 @@
 <article class="app-prose">
     <h2 id="getting-started">1. Getting started</h2>
     <p>
-        concinnity works offline, so you can start planning as soon as you open it.
+        concinnity works offline, so you can start planning as soon as you open it. {{ appPage.app.platform }}
     </p>
     <ul>
         <li><strong>Add a task:</strong> capture it with a title as soon as it comes up. You can add notes, tags, or a project to keep related work together.</li>
         <li><strong>Plan your day or week:</strong> give tasks a day or time to build a plan, and review your week ahead.</li>
         <li><strong>Make time to focus:</strong> schedule focus sessions for the work that needs your full attention.</li>
     </ul>
+    <p>
+        For step-by-step help, read <a href="/apps/concinnity/guide/">How to use concinnity</a>. For an overview of the app, see the <a href="/apps/concinnity/">concinnity page</a>.
+    </p>
 
-    <h2 id="calendars">2. Connecting or disconnecting calendars</h2>
+    <h2 id="pace-suggestions">2. No pace suggestions yet</h2>
+    <p>
+        concinnity needs at least five finished tasks that have both an estimate and recorded time before it makes pace suggestions. Until then, See an Example shows them on sample work, kept separate from your own data. You can open it at <strong>Settings → Example</strong>, and choose <strong>Leave</strong> to return.
+    </p>
+
+    <h2 id="clock-still-recording">3. A clock is still recording</h2>
+    <p>
+        Removing a running clock from Clocks does not stop it. Stop it from Focus, or start another clock.
+    </p>
+
+    <h2 id="calendars">4. Connecting or disconnecting calendars</h2>
     <p>
         Calendar access is optional. When concinnity asks for access, allow it to see your events on the timeline next to your planned work.
     </p>
     <ul>
         <li><strong>To connect later on iPhone or iPad:</strong> open Settings, go to Privacy &amp; Security, then Calendars, and choose concinnity. Full access lets the app show your events.</li>
-        <li><strong>To connect later on Mac:</strong> open System Settings, go to Privacy &amp; Security, then Calendars, and turn on concinnity.</li>
         <li><strong>To disconnect:</strong> turn off concinnity’s calendar access in the same place. Your events stay in your calendars, including any you created from concinnity.</li>
         <li><strong>If an event is missing:</strong> check that the calendar account holding it is set up and syncing on this device.</li>
     </ul>
@@ -23,38 +35,41 @@
         concinnity only creates or edits an event when you choose to.
     </p>
 
-    <h2 id="icloud-sync">3. iCloud sync</h2>
+    <h2 id="icloud-sync">5. iCloud sync</h2>
     <p>
-        Turn iCloud sync on or off in concinnity’s settings. Sync uses your private iCloud database, so each device must be signed in to the same Apple Account. Turning sync off stops syncing from that device. It does not delete data already stored in iCloud.
+        iCloud sync is on by default. To turn it off or back on, use <strong>Settings → Sync with iCloud</strong> in concinnity on each device. A change takes effect the next time the app opens. Turning sync off does not delete data already stored in iCloud, and you can keep using the app offline and without iCloud.
+    </p>
+    <p>
+        Sync uses your private iCloud database, so each device must be signed in to the same Apple Account.
     </p>
     <p>
         If another device has not updated:
     </p>
     <ol>
-        <li>Check that iCloud sync is turned on in concinnity’s settings on both devices.</li>
+        <li>Check that <strong>Settings → Sync with iCloud</strong> is on in concinnity on both devices.</li>
         <li>Check that both devices are signed in to the same Apple Account and that iCloud is allowed for concinnity in your device’s iCloud settings.</li>
         <li>Check that both devices are online and that your iCloud storage is not full.</li>
         <li>Open concinnity on both devices and give it a few minutes. Low Power Mode and Low Data Mode can delay syncing.</li>
         <li>Update concinnity to the latest version on each device.</li>
     </ol>
 
-    <h2 id="permissions">4. Notifications, widgets, and Live Activities</h2>
+    <h2 id="permissions">6. Notifications, widgets, and Live Activities</h2>
     <ul>
-        <li><strong>Notifications:</strong> reminders are optional and scheduled on your device. If they are not appearing, check that notifications are allowed for concinnity in Settings on iPhone or iPad, or in System Settings on Mac. Check that a Focus mode is not silencing them.</li>
-        <li><strong>Widgets:</strong> add a concinnity widget by editing your Home Screen or Lock Screen on iPhone or iPad, or by choosing Edit Widgets on Mac. If a widget looks out of date, open the app to refresh it.</li>
-        <li><strong>Live Activities:</strong> if they do not appear, check that Live Activities are allowed for concinnity in the app’s entry in Settings.</li>
+        <li><strong>Notifications:</strong> reminders are optional and scheduled on your device. If they are not appearing, check that notifications are allowed for concinnity in Settings. Check that a Focus mode is not silencing them.</li>
+        <li><strong>Widgets:</strong> add a concinnity widget by editing your Home Screen or Lock Screen on iPhone or iPad. If a widget looks out of date, open the app to refresh it.</li>
+        <li><strong>Live Activities:</strong> on iPhone, they cover focus sessions, Task Clocks and, if chosen in settings, the task planned now. If they do not appear, check that Live Activities are allowed for concinnity in the app’s entry in Settings.</li>
     </ul>
     <p>
         Widgets and Live Activities can show parts of your plan on the Lock Screen, where anyone who can see your device may read them.
     </p>
 
-    <h2 id="report-a-problem">5. Reporting a problem</h2>
+    <h2 id="report-a-problem">7. Reporting a problem</h2>
     <p>
         Email <a href="{{ apps.supportEmailUrl }}">{{ apps.supportEmail }}</a> and include:
     </p>
     <ul>
-        <li>Your device model, for example iPhone 16 or MacBook Air.</li>
-        <li>Your iOS, iPadOS, or macOS version.</li>
+        <li>Your device model, for example iPhone 16 or iPad Air.</li>
+        <li>Your iOS or iPadOS version.</li>
         <li>The concinnity app version.</li>
         <li>The steps that cause the problem, what you expected to happen, and what happened instead.</li>
     </ul>
@@ -65,7 +80,7 @@
         We aim to respond within a few days.
     </p>
 
-    <h2 id="privacy-and-data">6. Privacy and your data</h2>
+    <h2 id="privacy-and-data">8. Privacy and your data</h2>
     <p>
         To learn how concinnity stores your planner, uses calendar access, and how to delete your data, read the <a href="/apps/concinnity/privacy/">concinnity Privacy Policy</a>.
     </p>

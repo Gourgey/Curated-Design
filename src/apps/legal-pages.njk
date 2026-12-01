@@ -6,6 +6,8 @@ pagination:
 permalink: "apps/{{ appPage.app.slug }}/{{ appPage.kind }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
+  ogImageFinal: "{% if appPage.app.ogImageOnAllPages %}{{ appPage.app.ogImage }}{% endif %}"
+  ogImageAlt: "{% if appPage.app.ogImageOnAllPages %}{{ appPage.app.ogImageAlt }}{% endif %}"
   title: "{% if appPage.meta.title %}{{ appPage.meta.title }}{% else %}{{ appPage.app.name }} {{ appPage.title }} – Curated Design Studio{% endif %}"
   description: "{% if appPage.meta.description %}{{ appPage.meta.description }}{% else %}{{ appPage.title }} for {{ appPage.app.name }} by Curated Design Studio.{% endif %}"
 htmlClass: app-page
@@ -21,7 +23,7 @@ sectionTop: true
             {{ backlinkPill("/apps/" + appPage.app.slug + "/", "Back to " + appPage.app.name) }}
 
             <header class="app-header app-header--compact">
-                <p class="app-kicker">{{ appPage.app.name }}</p>
+                <p class="app-kicker{% if appPage.app.lowercaseName %} app-name-lower{% endif %}">{{ appPage.app.name }}</p>
                 <h1 class="app-title">{% if appPage.kind == "guide" %}How to use {{ appPage.app.name }}{% else %}{{ appPage.title }}{% endif %}</h1>
                 <p class="app-lead">{% if appPage.kind == "terms" or appPage.kind == "data-processing" %}Effective date{% else %}Last updated{% endif %}: {{ appPage.pageLastUpdated or appPage.app.lastUpdated or apps.lastUpdated }}</p>
             </header>

@@ -23,8 +23,8 @@ sectionTop: true
             {{ backlinkPill("/apps/", "Back to Digital Tools") }}
 
             <header class="app-header">
-                <p class="app-kicker">{{ app.eyebrow }}</p>
-                <h1 class="app-title">{{ app.name }}</h1>
+                <p class="app-kicker">{% if app.headline %}<span{% if app.lowercaseName %} class="app-name-lower"{% endif %}>{{ app.name }}</span> · {% endif %}{{ app.eyebrow }}</p>
+                <h1 class="app-title">{{ app.headline or app.name }}</h1>
                 <p class="app-lead">{{ app.overview }}</p>
             </header>
 
@@ -134,6 +134,11 @@ sectionTop: true
                 <p>{{ faq.a }}</p>
                 {% endfor %}
             </article>
+            {% endif %}
+
+            {% if app.appStoreUrl and app.appStoreBadgeAtEnd %}
+            {% set href = app.appStoreUrl %}
+            {% include "partials/app-store-badge.njk" %}
             {% endif %}
         </div>
     </section>

@@ -12,6 +12,11 @@ const lastUpdated = "29 April 2026";
 const supportEmail = "info@curateddesign.studio";
 const supportEmailUrl = `mailto:${supportEmail}`;
 
+// concinnity's App Store listing, for iPhone and iPad. The Mac version is not yet approved;
+// when it is released, update concinnityAvailability and the Mac wording it stands in for.
+const concinnityAppStoreUrl = "https://apps.apple.com/gb/app/id6814667351";
+const concinnityAvailability = "Available for iPhone and iPad. Mac version coming soon.";
+
 const items = [
   // ProcureCore was released on the App Store on 2026-11-13. The "coming soon" and
   // "in development and releasing" wording has been replaced with "available now"
@@ -167,26 +172,44 @@ const items = [
   {
     name: "concinnity",
     slug: "concinnity",
-    // Phone screenshots for the /apps/ showcase; the first is shown front and centre.
+    // The name is always lower case, including where kickers are set in capitals.
+    lowercaseName: true,
+    // Phone screenshots, in App Store order: the first three are shown on the /apps/
+    // showcase (the first front and centre) and all six on the app's own page.
     screenshots: [
-      { src: "/assets/images/app_screenshots/concinnity/01-today.webp", alt: "concinnity Today view with planned time, a Top 3, and the day timeline" },
-      { src: "/assets/images/app_screenshots/concinnity/04-matrix.webp", alt: "concinnity priority matrix" },
-      { src: "/assets/images/app_screenshots/concinnity/06-insights.webp", alt: "concinnity insights view" },
+      { src: "/assets/images/app_screenshots/concinnity/01-today-at-your-pace.webp", caption: "Know if your day really fits.", alt: "Today screen for Tuesday 6 October: 4h planned, 2h 30m free and 1h 30m of meetings, with the line At your pace: about 5h 30m, 1h free, above the day timeline." },
+      { src: "/assets/images/app_screenshots/concinnity/02-capacity-at-your-pace.webp", caption: "Planned at the pace you actually work.", alt: "Day capacity sheet showing 5h 30m planned at your pace and 1h free, and that the plan is likely to take 1h 30m longer than planned." },
+      { src: "/assets/images/app_screenshots/concinnity/03-plan-a-task-at-your-pace.webp", caption: "Realistic lengths, learned from you.", alt: "Plan a Task screen with a 30-minute dial and a suggestion of 40 minutes at your pace, because tasks typically take 38% longer than estimated across 8 tasks." },
+      { src: "/assets/images/app_screenshots/concinnity/04-shut-down-estimates.webp", caption: "See how close your estimates came.", alt: "Shut Down screen showing two completed tasks that took 1h against 45m estimated, with the tasks done and those still open." },
+      { src: "/assets/images/app_screenshots/concinnity/05-project-time.webp", caption: "Time for every project, ready to invoice.", alt: "Time tab of a project named Portland Place, with 3h 30m tracked this month across two tasks and an Export button." },
+      { src: "/assets/images/app_screenshots/concinnity/06-focus.webp", caption: "Focus, and every minute counts.", alt: "Pomodoro focus timer with 21:48 remaining on the task Finish client presentation, one of its three steps ticked off." },
     ],
+    showScreenshotGallery: true,
+    // Finished 1200x630 share image, used for og:image and twitter:image on this page and
+    // on the guide, privacy and support pages.
+    ogImage: "/assets/images/og/concinnity-og.jpg",
+    ogImageAlt: "concinnity, with the tagline Plan at your real pace, next to an iPhone screenshot of the Today screen showing 4h planned and about 5h 30m at your pace.",
+    ogImageOnAllPages: true,
     eyebrow: "Daily planning",
+    headline: "Plan at your real pace",
     description:
-      "A native daily planner for iPhone, iPad, and Mac that brings tasks, calendar events, and focus sessions into one calm view of the day.",
+      "A daily planner that learns how long your work really takes, and tells you whether your day fits.",
     overview:
-      "concinnity is a daily planner for capturing tasks, planning days and weeks, seeing calendar events alongside planned work, and making time for focused sessions.",
-    lastUpdated: "24 September 2026",
+      "Most planners assume your work will take exactly as long as you guess. It rarely does. concinnity is a daily planner that learns how long things actually take you, and plans your day with that.",
+    platform: concinnityAvailability,
+    lastUpdated: "1 December 2026",
     information: [
       {
         label: "Platform",
-        value: "iPhone, iPad, and Mac",
+        value: concinnityAvailability,
+      },
+      {
+        label: "Requires",
+        value: "iOS or iPadOS 18 or later",
       },
       {
         label: "Storage and sync",
-        value: "Works offline and stores data on your device, with optional iCloud sync",
+        value: "Works offline and stores data on your device, with iCloud sync on by default",
       },
       {
         label: "Calendar",
@@ -202,29 +225,47 @@ const items = [
         url: supportEmailUrl,
       },
     ],
+    // Published as featureList structured data; each matches the summary copy.
     highlights: [
-      "Capture tasks as they come up, and keep them organised with projects, tags, and notes.",
-      "Plan your days and weeks, with calendar events shown alongside the work you have planned.",
-      "Schedule focus sessions, and keep the day in view with widgets and Live Activities.",
+      "See whether the day really fits, with your plan checked against your calendar, working hours and pace.",
+      "Get a suggested length for a task, based on how long similar work has taken you.",
+      "See when a project is likely to be finished at your pace.",
+      "Switch between tasks with Task Clocks.",
+      "See time per task and project, and export a timesheet as a CSV file.",
+      "Shut Down the Day shows what you finished, what’s still open, and how close your estimates came.",
     ],
     summaryInclude: "apps/concinnity-summary.njk",
-    appStoreUrl: "",
+    appStoreUrl: concinnityAppStoreUrl,
+    installUrl: concinnityAppStoreUrl,
+    appStoreBadgeAtEnd: true,
     guide: readGuide("concinnity"),
     supportPages: ["guide", "privacy", "support"],
     applicationCategory: "ProductivityApplication",
-    operatingSystem: "iOS, iPadOS, macOS",
+    operatingSystem: "iOS 18 or later, iPadOS 18 or later",
     faqs: [
       {
         q: "What is concinnity?",
-        a: "concinnity is a native daily planner for iPhone, iPad, and Mac. It brings tasks, calendar events, and focus sessions into one calm view of the day.",
+        a: `concinnity is a daily planner that learns how long your tasks really take and shows whether your day fits. ${concinnityAvailability}`,
       },
       {
         q: "Who is concinnity for?",
-        a: "Anyone who wants a single, calm plan for the day: somewhere to capture tasks as they come up, see them next to calendar events, plan days and weeks, and set aside time for focused work.",
+        a: "People who plan their own working day and account for their time, such as freelancers, consultants, designers, developers and writers.",
+      },
+      {
+        q: "How does concinnity learn my pace?",
+        a: "It compares your estimates with the time you record, by tag, project and area. Time can come from the focus timer, Task Clocks, time you log by hand, or your answer to “How long did it take?” when you finish a task.",
+      },
+      {
+        q: "How soon does it work?",
+        a: "Pace features need at least five finished tasks with an estimate and recorded time. Until then, See an Example shows them on sample work, kept separate from your own data.",
+      },
+      {
+        q: "Do I need an account?",
+        a: "No.",
       },
       {
         q: "Does concinnity work offline?",
-        a: "Yes. concinnity works offline and stores your planner on your device. Optional iCloud sync keeps your iPhone, iPad, and Mac up to date through your own private iCloud database.",
+        a: "Yes. concinnity works offline and keeps your planner on your device. iCloud sync, on by default, keeps your devices up to date through your own private iCloud database. You can turn it off in Settings.",
       },
       {
         q: "Does concinnity connect to my calendar?",
@@ -232,31 +273,30 @@ const items = [
       },
       {
         q: "Can I see my plan without opening the app?",
-        a: "Yes. concinnity offers widgets for the Home Screen and Lock Screen on iPhone and iPad and for the Mac, and Live Activities keep the day in view.",
+        a: "Yes. concinnity offers widgets for the Home Screen and Lock Screen on iPhone and iPad. On iPhone, Live Activities cover focus sessions, Task Clocks and, if chosen in settings, the task planned now.",
       },
       {
         q: "Does concinnity track me?",
         a: "No. concinnity has no advertising, tracking, or third-party analytics, and Curated Design cannot see your planner content.",
       },
     ],
-    metaTitle: "concinnity — Daily Planner for iPhone, iPad and Mac",
-    metaDescription:
-      "concinnity is a native daily planner for iPhone, iPad, and Mac. Capture tasks, plan days and weeks alongside your calendar, and schedule focus sessions. No ads, no tracking, no analytics.",
+    metaTitle: `concinnity: Plan at Your Real Pace | Daily Planner. ${concinnityAvailability}`,
+    metaDescription: `concinnity is a daily planner that learns how long your tasks really take and shows whether your day fits. Private, with no account, ads or tracking. ${concinnityAvailability}`,
     pageMeta: {
       guide: {
         title: "How to Use concinnity — Curated Design",
         description:
-          "How to use concinnity: adding tasks, planning your day, Top 3, projects, focus sessions, calendars, reminders, and sync.",
+          "How to use concinnity: planning at your pace, Task Clocks, projects and timesheets, focus sessions, calendars, reminders, and sync.",
       },
       privacy: {
         title: "concinnity Privacy Policy — Curated Design",
         description:
-          "How concinnity handles your planner data: stored on your device, optionally synced through your private iCloud database, with no advertising, tracking, analytics, or Curated Design server.",
+          "How concinnity handles your planner data: stored on your device and, unless you turn sync off, in your own private iCloud database, with no advertising, tracking, analytics, or Curated Design server.",
       },
       support: {
         title: "concinnity Support — Curated Design",
         description:
-          "Help with concinnity: getting started, calendar access, iCloud sync, notifications, widgets, Live Activities, and how to report a problem.",
+          "Help with concinnity: pace suggestions, clocks, calendar access, iCloud sync, notifications, widgets, Live Activities, and how to report a problem.",
       },
     },
   },

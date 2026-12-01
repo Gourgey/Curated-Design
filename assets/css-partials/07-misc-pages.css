@@ -91,6 +91,10 @@ body.app-page .hero-brand {
     color: rgba(0, 0, 0, 0.62);
 }
 
+.app-name-lower {
+    text-transform: none;
+}
+
 .app-title {
     margin: 0 0 14px;
     font-size: clamp(32px, 4vw, 58px);
@@ -1002,6 +1006,13 @@ body.recovery-page {
     margin: 32px 0;
     padding: 0;
     list-style: none;
+}
+
+/* Six screenshots sit as two rows of three, rather than five and one. */
+@media (min-width: 700px) {
+    .app-shots:has(> li:nth-child(6):last-child) {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
 
 .app-shots--ipad {

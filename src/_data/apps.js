@@ -12,10 +12,9 @@ const lastUpdated = "29 April 2026";
 const supportEmail = "info@curateddesign.studio";
 const supportEmailUrl = `mailto:${supportEmail}`;
 
-// concinnity's App Store listing, for iPhone and iPad. The Mac version is not yet approved;
-// when it is released, update concinnityAvailability and the Mac wording it stands in for.
+// concinnity's App Store listing, for iPhone, iPad and Mac.
 const concinnityAppStoreUrl = "https://apps.apple.com/gb/app/id6814667351";
-const concinnityAvailability = "Available for iPhone and iPad. Mac version coming soon.";
+const concinnityAvailability = "Available for iPhone, iPad and Mac.";
 
 const items = [
   // ProcureCore was released on the App Store on 2026-11-13. The "coming soon" and
@@ -184,11 +183,16 @@ const items = [
       { src: "/assets/images/app_screenshots/concinnity/05-project-time.webp", caption: "Time for every project, ready to invoice.", alt: "Time tab of a project named Portland Place, with 3h 30m tracked this month across two tasks and an Export button." },
       { src: "/assets/images/app_screenshots/concinnity/06-focus.webp", caption: "Focus, and every minute counts.", alt: "Pomodoro focus timer with 21:48 remaining on the task Finish client presentation, one of its three steps ticked off." },
     ],
+    macScreenshots: [
+      { src: "/assets/images/app_screenshots/concinnity/01-today-at-your-pace-mac.webp", caption: "Know if your day really fits.", alt: "Mac: Today window with 4h planned, 2h 30m free and 1h 30m of meetings, the line At your pace: about 5h 30m, 1h free, the day timeline and a list of unplanned tasks." },
+      { src: "/assets/images/app_screenshots/concinnity/03-plan-a-task-at-your-pace-mac.webp", caption: "Realistic lengths, learned from you.", alt: "Mac: Plan a Task window with a 30-minute dial and a suggestion of 40 minutes at your pace, because tasks typically take 38% longer than estimated across 8 tasks." },
+      { src: "/assets/images/app_screenshots/concinnity/05-project-time-mac.webp", caption: "Time for every project, ready to invoice.", alt: "Mac: Time tab of a project named Portland Place, with 3h 30m tracked this month across two tasks and an Export button." },
+    ],
     showScreenshotGallery: true,
     // Finished 1200x630 share image, used for og:image and twitter:image on this page and
     // on the guide, privacy and support pages.
     ogImage: "/assets/images/og/concinnity-og.jpg",
-    ogImageAlt: "concinnity, with the tagline Plan at your real pace, next to an iPhone screenshot of the Today screen showing 4h planned and about 5h 30m at your pace.",
+    ogImageAlt: "concinnity, with the tagline Plan at your real pace and For iPhone, iPad and Mac, next to an iPhone screenshot of the Today screen showing 4h planned and about 5h 30m at your pace.",
     ogImageOnAllPages: true,
     eyebrow: "Daily planning",
     headline: "Plan at your real pace",
@@ -197,7 +201,11 @@ const items = [
     overview:
       "Most planners assume your work will take exactly as long as you guess. It rarely does. concinnity is a daily planner that learns how long things actually take you, and plans your day with that.",
     platform: concinnityAvailability,
-    lastUpdated: "1 December 2026",
+    lastUpdated: "10 December 2026",
+    // The privacy policy did not change when the Mac version was released.
+    pageLastUpdated: {
+      privacy: "1 December 2026",
+    },
     information: [
       {
         label: "Platform",
@@ -205,7 +213,7 @@ const items = [
       },
       {
         label: "Requires",
-        value: "iOS or iPadOS 18 or later",
+        value: "iOS or iPadOS 18, or macOS 15, or later",
       },
       {
         label: "Storage and sync",
@@ -230,7 +238,7 @@ const items = [
       "See whether the day really fits, with your plan checked against your calendar, working hours and pace.",
       "Get a suggested length for a task, based on how long similar work has taken you.",
       "See when a project is likely to be finished at your pace.",
-      "Switch between tasks with Task Clocks.",
+      "Switch between tasks with Task Clocks, from the app, a Live Activity on iPhone or the Mac menu bar.",
       "See time per task and project, and export a timesheet as a CSV file.",
       "Shut Down the Day shows what you finished, what’s still open, and how close your estimates came.",
     ],
@@ -241,7 +249,7 @@ const items = [
     guide: readGuide("concinnity"),
     supportPages: ["guide", "privacy", "support"],
     applicationCategory: "ProductivityApplication",
-    operatingSystem: "iOS 18 or later, iPadOS 18 or later",
+    operatingSystem: "iOS 18 or later, iPadOS 18 or later, macOS 15 or later",
     faqs: [
       {
         q: "What is concinnity?",
@@ -280,8 +288,8 @@ const items = [
         a: "No. concinnity has no advertising, tracking, or third-party analytics, and Curated Design cannot see your planner content.",
       },
     ],
-    metaTitle: `concinnity: Plan at Your Real Pace | Daily Planner. ${concinnityAvailability}`,
-    metaDescription: `concinnity is a daily planner that learns how long your tasks really take and shows whether your day fits. Private, with no account, ads or tracking. ${concinnityAvailability}`,
+    metaTitle: "concinnity: Plan at Your Real Pace | Daily Planner for iPhone, iPad and Mac",
+    metaDescription: `concinnity is a daily planner that learns how long your tasks really take and shows whether your day fits. Private, with no account, ads or tracking.`,
     pageMeta: {
       guide: {
         title: "How to Use concinnity — Curated Design",

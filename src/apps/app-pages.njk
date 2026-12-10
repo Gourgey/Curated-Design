@@ -65,6 +65,19 @@ sectionTop: true
                     {% endfor %}
                 </ul>
                 {% endif %}
+                {% if app.macScreenshots %}
+                <h3>On Mac</h3>
+                <ul class="app-shots app-shots--mac" aria-label="{{ app.name }} screenshots on Mac">
+                    {% for shot in app.macScreenshots %}
+                    <li>
+                        <figure>
+                            {% image shot.src, shot.alt, "(max-width: 820px) 90vw, 820px", "lazy", "app-shot-image", "card" %}
+                            <figcaption>{{ shot.caption }}</figcaption>
+                        </figure>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
             </section>
             {% endif %}
 

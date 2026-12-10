@@ -1019,6 +1019,14 @@ body.recovery-page {
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
 }
 
+.app-shots--mac {
+    grid-template-columns: 1fr;
+}
+
+.app-shots--mac .app-shot-image {
+    border-radius: 10px;
+}
+
 .app-shots figure {
     margin: 0;
 }

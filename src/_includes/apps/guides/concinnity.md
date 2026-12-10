@@ -1,4 +1,4 @@
-concinnity helps you collect tasks, decide what matters today, make time for the work, and see how long it actually takes. Available for iPhone and iPad. Mac version coming soon.
+concinnity helps you collect tasks, decide what matters today, make time for the work, and see how long it actually takes. You can use it on iPhone, iPad and Mac.
 
 ## Getting Started
 

@@ -29,6 +29,13 @@ p{font-size:12.6px;line-height:1.9;color:#4a443d}
 .feat div{flex:1;padding-top:18px}
 .feat b{display:block;font-family:Corm;font-weight:500;font-size:20px;color:var(--ink);margin-bottom:4px}
 .feat span{font-size:11px;color:var(--muted);letter-spacing:.04em}
+.part ul{flex:1;list-style:none}
+.part li{font-size:12.6px;line-height:1.45;color:#4a443d;padding:8px 0 9px;border-bottom:1px solid #d8cfc2}
+.part li:first-child{padding-top:0}
+.part dl div{display:flex;align-items:baseline;padding:7px 0 8px;border-bottom:1px solid #d8cfc2}
+.part dl div:first-child{padding-top:0}
+.part dt{width:180px;font-weight:400;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze)}
+.part dd{font-size:12.6px;line-height:1.45;color:#4a443d}
 </style></head><body>
 
 <!-- 01 COVER -->
@@ -197,21 +204,71 @@ p{font-size:12.6px;line-height:1.9;color:#4a443d}
  <div class="pn" style="right:56px;bottom:24px">13</div>
 </div>
 
-<!-- 14 FLOOR PLAN (full page height, uncropped) -->
-<div class="page" id="p14" style="background:#fff">
- <img src="renders/floorplan.png" alt="Floor plan" style="position:absolute;left:0;top:14px;width:100%;height:766px;object-fit:contain">
- <div class="eb" style="position:absolute;left:56px;bottom:24px;font-size:9px">Floor plan &middot; approx. 2,796 sq ft (259.76 <span style="text-transform:none">m²</span>)</div>
- <div class="pn" style="right:72px;bottom:24px">14</div>
+<!-- 14 PARTICULARS -->
+<div class="page part" id="p14">
+ <div style="position:absolute;left:56px;top:82px;width:488px">
+  <div class="eb">Key Features</div><div class="rule"></div>
+  <div style="display:flex;gap:34px">
+   <ul>
+    <li>Approx. 2,796 sq ft (259.76 sq m)</li>
+    <li>Penthouse over third floor and mezzanine</li>
+    <li>Kitchen, dining and reception room of 59’1&nbsp;×&nbsp;32’10</li>
+    <li>Ceiling height of approximately 4.35m</li>
+    <li>Eight windows with views over Park Crescent Gardens</li>
+    <li>Principal suite with walk-in wardrobe</li>
+    <li>Retractable rooflight over principal bedroom</li>
+   </ul>
+   <ul>
+    <li>Two further bedrooms, both en suite with built-in storage</li>
+    <li>Guest cloakroom &amp; utility room</li>
+    <li>Direct lift access &amp; air conditioning</li>
+    <li>Daytime concierge &amp; 24-hour security</li>
+    <li>Residents’ cinema, games room &amp; lounge</li>
+    <li>Residents’ gym, treatment rooms, steam room &amp; sauna</li>
+    <li>Private key access to 8 acres of gardens with grass tennis courts</li>
+   </ul>
+  </div>
+ </div>
+ <div style="position:absolute;left:592px;top:82px;width:475px">
+  <div class="eb">Particulars</div><div class="rule"></div>
+  <dl>
+   <div><dt>Guide Price</dt><dd>£10,000,000</dd></div>
+   <div><dt>Accommodation</dt><dd>Approximately 2,796 sq ft (259.76 sq m)</dd></div>
+   <div><dt>Bedrooms</dt><dd>3, plus study</dd></div>
+   <div><dt>Tenure</dt><dd>Leasehold (expires December 2157)</dd></div>
+   <div><dt>Ground Rent</dt><dd>£400 per annum</dd></div>
+   <div><dt>Service Charge</dt><dd>£19,586 per annum</dd></div>
+   <div><dt>Council Tax</dt><dd>Band H</dd></div>
+   <div><dt>EPC Rating</dt><dd>C</dd></div>
+   <div><dt>Local Authority</dt><dd>City of Westminster</dd></div>
+  </dl>
+ </div>
+ <div style="position:absolute;left:56px;top:534px;width:488px">
+  <div class="eb">Location</div><div class="rule"></div>
+  <p>The grand boulevard of Portland Place runs between the greenery of Park Crescent and Regent’s Park, well placed for the boutiques and restaurants of Marylebone and Mayfair and the shopping of Oxford Street. Regent’s Park and Great Portland Street Underground stations are each approximately 0.2 miles away, and Oxford Circus approximately 0.5 miles.</p>
+ </div>
+ <div style="position:absolute;left:592px;top:534px;width:475px">
+  <div class="eb">Viewings</div><div class="rule"></div>
+  <p>Strictly by appointment only.</p>
+ </div>
+ <div class="eb" style="position:absolute;left:56px;bottom:24px;font-size:9.5px">Particulars</div>
+ <div class="pn" style="right:56px;bottom:24px">14</div>
 </div>
 
-<!-- 15 THE OUTLOOK -->
-<div class="page" id="p15">
+<!-- 15 FLOOR PLAN (client's page image, full bleed; white patch hides its baked-in page number) -->
+<div class="page" id="p15" style="background:#fff">
+ <img src="renders/floorplan-page.png" alt="Floor plan" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain">
+ <div style="position:absolute;left:1040px;top:752px;width:40px;height:24px;background:#fff"></div>
+ <div class="pn" style="right:54px;bottom:22.6px;font-size:10px;letter-spacing:.2em;font-weight:400;color:#757575">15</div>
+</div>
+
+<!-- 16 THE OUTLOOK -->
+<div class="page" id="p16">
  <div class="ph" style="inset:0;background-image:url(renders/park-view.jpg);background-position:50% 50%"></div>
- <div class="box" style="right:56px;top:56px">
-  <div class="eb">The Outlook</div><h2 class="disp">Overlooking <i>Park Crescent Gardens</i></h2>
-  <p>The dual aspect living area has eight windows with views over Park Crescent Gardens, eight acres of private gardens, towards Regent's Park.</p>
+ <div class="box" style="right:56px;top:56px;width:auto;padding:25px 26px 24px;white-space:nowrap">
+  <h2 class="disp" style="font-size:24.6px;line-height:1.17;margin:0">Overlooking the Privately Accessible<br>8 Acres of <i>Park Crescent Gardens</i></h2>
  </div>
- <div class="pn" style="left:56px;color:#fff">15</div>
+ <div class="pn" style="left:56px;color:#fff">16</div>
 </div>
 
 </body></html>
